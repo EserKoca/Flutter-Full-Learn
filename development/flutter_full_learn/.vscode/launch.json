@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "flutter_full_learn",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/202/main.dart"
+        },
+        {
+            "name": "flutter_full_learn (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile",
+            "program": "lib/202/main.dart"
+        },
+        {
+            "name": "flutter_full_learn (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release",
+            "program": "lib/202/main.dart"
+        }
+    ]
+}
